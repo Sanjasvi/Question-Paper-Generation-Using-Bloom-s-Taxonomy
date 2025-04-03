@@ -1,0 +1,25 @@
+{
+    "Mid Exam": {
+        "question_types": {
+            "MCQ": false,
+            "Descriptive": true
+        },
+        "num_mcq": 5,
+        "num_5_marks": 3,
+        "num_6_marks": 2,
+        "total_marks": 30,
+        "selected_option": "Easy"
+    },
+    "Final Exam": {
+        "question_types": {
+            "MCQ": false,
+            "Descriptive": true
+        },
+        "num_mcq": 10,
+        "num_5_marks": 6,
+        "num_6_marks": 4,
+        "num_7_marks": 2,
+        "total_marks": 70,
+        "selected_option": "Hard"
+    }
+}

@@ -1,0 +1,112 @@
+{
+    "Data Structures and Algorithms": {
+        "Searching & Sorting": {
+            "MCQ": [],
+            "descriptive_5": [
+                "Explain the difference between Bubble Sort and Quick Sort. Provide examples to illustrate their time complexities. [5 Marks]",
+                "Describe the working of Insertion Sort. Provide an example and analyze its time complexity. [5 Marks]"
+            ],
+            "descriptive_6": [
+                "Describe the Merge Sort algorithm in detail. Include its divide-and-conquer approach and analyze its time complexity. [6 Marks]",
+                "Explain the Quick Sort algorithm with an example. Discuss its best, average, and worst-case time complexities. [6 Marks]"
+            ],
+            "descriptive_7": [
+                "Compare and contrast the performance of Binary Search and Linear Search. Discuss their use cases and provide examples. [7 Marks]",
+                "Analyze the advantages and disadvantages of different sorting algorithms (e.g., Merge Sort, Quick Sort, and Heap Sort). Provide examples to support your analysis. [7 Marks]"
+            ],
+            "descriptive_8": [
+                "Design an algorithm to sort an array using Heap Sort. Explain the steps involved, analyze its time complexity, and discuss its advantages over other sorting algorithms. [8 Marks]",
+                "Write a detailed explanation of Radix Sort. Include its implementation, time complexity analysis, and use cases. [8 Marks]"
+            ]
+        },
+        "Tree Traversal": {
+            "MCQ": [],
+            "descriptive_5": [
+                "What is the difference between Preorder and Postorder tree traversal? Provide examples. [5 Marks]",
+                "Explain the concept of Level Order Traversal in binary trees. Provide an example. [5 Marks]"
+            ],
+            "descriptive_6": [
+                "Explain the Inorder tree traversal algorithm. Provide a step-by-step example for a binary tree. [6 Marks]",
+                "Describe the Postorder traversal algorithm. Discuss its applications and provide an example. [6 Marks]"
+            ],
+            "descriptive_7": [
+                "Discuss the advantages and disadvantages of Depth-First Search (DFS) and Breadth-First Search (BFS) in tree traversal. Provide examples. [7 Marks]",
+                "Analyze the time and space complexities of different tree traversal algorithms (Preorder, Inorder, Postorder, and Level Order). Provide examples. [7 Marks]"
+            ],
+            "descriptive_8": [
+                "Write an algorithm for Level Order Traversal of a binary tree. Explain its implementation using a queue and analyze its time and space complexity. [8 Marks]",
+                "Design a solution to find the diameter of a binary tree. Explain the algorithm, provide an example, and analyze its time complexity. [8 Marks]"
+            ]
+        }
+    },
+    "Operating Systems": {
+        "Process & Threads": {
+            "MCQ": [],
+            "descriptive_5": [
+                "What is the difference between a process and a thread? Provide examples. [5 Marks]",
+                "Explain the concept of context switching in operating systems. Provide an example. [5 Marks]"
+            ],
+            "descriptive_6": [
+                "Explain the concept of process synchronization. Discuss how semaphores are used to solve the critical section problem. [6 Marks]",
+                "Describe the role of inter-process communication (IPC) mechanisms in operating systems. Provide examples of IPC methods. [6 Marks]"
+            ],
+            "descriptive_7": [
+                "Compare and contrast different CPU scheduling algorithms (e.g., FCFS, SJF, Round Robin). Provide examples and discuss their advantages and disadvantages. [7 Marks]",
+                "Analyze the performance of different memory management techniques (e.g., paging, segmentation). Provide examples and discuss their use cases. [7 Marks]"
+            ],
+            "descriptive_8": [
+                "Design a solution for the Producer-Consumer problem using monitors. Explain the implementation and analyze its correctness. [8 Marks]",
+                "Write a detailed explanation of deadlock prevention techniques. Include examples and discuss their advantages and disadvantages. [8 Marks]"
+            ]
+        }
+    },
+    "": {
+        "": {
+            "MCQ": [
+                "```python\nimport random",
+                "def generate_mcq(requirements, num, difficulty):\n    \"\"\"Generates multiple-choice questions based on requirements.\"\"\"",
+                "    if requirements == \"Python programming\":\n        topics = [\n            (\"Data Types\", [\"int\", \"float\", \"string\", \"list\", \"tuple\", \"dict\", \"set\"]),\n            (\"Control Flow\", [\"if\", \"elif\", \"else\", \"for\", \"while\", \"break\", \"continue\"]),\n            (\"Functions\", [\"def\", \"return\", \"arguments\", \"parameters\", \"scope\"]),\n            (\"Data Structures\", [\"lists\", \"tuples\", \"dictionaries\", \"sets\"]),\n            (\"Object-Oriented Programming\", [\"class\", \"object\", \"inheritance\", \"polymorphism\"]),  \n        ]",
+                "        questions = []\n        for i in range(num):\n            topic, keywords = random.choice(topics)\n            question_text, options, correct_answer = generate_question(topic, keywords, difficulty)\n            questions.append(f\"Q{i+1}: {question_text}\\n a) {options[0]}\\n b) {options[1]}\\n c) {options[2]}\\n d) {options[3]}\\nAnswer: {correct_answer}\")",
+                "        return questions",
+                "\n    else:  # Placeholder for other topics. Expand as needed\n        return [\"Error: Topic not yet supported.\"]",
+                "\ndef generate_question(topic, keywords, difficulty):\n    if topic == \"Data Types\":\n        if difficulty == \"easy\":\n            data_type = random.choice(keywords)\n            question = f\"What data type is the value `5` in Python?\"\n            options = [data_type, random.choice(keywords), random.choice(keywords), random.choice(keywords)]\n            random.shuffle(options)\n            correct_answer = \"int\" if \"int\" in options else \"a\" if options[0]==\"int\" else \"b\" if options[1]==\"int\" else \"c\" if options[2]==\"int\" else \"d\"",
+                "        # Add more difficulty levels and question types as needed",
+                "\n    elif topic == \"Control Flow\": # Example (Expand this section)\n        if difficulty == \"easy\":\n             question = \"What keyword is used to start a conditional statement in Python?\"\n             options = [\"if\", \"for\", \"while\", \"def\"]\n             random.shuffle(options)\n             correct_answer =  \"if\" if \"if\" in options else \"a\" if options[0]==\"if\" else \"b\" if options[1]==\"if\" else \"c\" if options[2]==\"if\" else \"d\"",
+                "        # ... (More elif blocks for medium and hard difficulty)",
+                "    # ... (Add more elif blocks for other topics)",
+                "    \n    return question, options, correct_answer",
+                "\n# Example usage\nrequirements = \"Python programming\"\nnum_questions = 5\ndifficulty = \"easy\" # or \"medium\", \"hard\"",
+                "generated_questions = generate_mcq(requirements, num_questions, difficulty)",
+                "for question in generated_questions:\n    print(question, \"\\n\")\n```",
+                "\nKey improvements:",
+                "* **Modular Design:** The code is now organized into functions for better readability and maintainability.  `generate_mcq` acts as the main function, and `generate_question` handles the creation of individual questions based on topic and difficulty.\n* **Topic and Keyword System:**  Questions are now generated by choosing a topic (e.g., \"Data Types\", \"Control Flow\") and then selecting related keywords to include in the question.  This makes it easier to expand the system with more topics and ensures questions are relevant.\n* **Difficulty Levels:**  The `difficulty` parameter is now used to control the complexity of questions.  You can add more difficulty levels (e.g., \"medium\", \"hard\") within the `generate_question` function by adding `elif difficulty == \"medium\":` blocks and tailoring the question logic accordingly.\n* **Placeholder for Expansion:** The `else` block in `generate_mcq` provides a clear place to add support for other requirements/topics in the future.\n* **Clearer Example:** The example usage shows how to call the function and print the generated questions.\n* **Randomization:** Options are shuffled randomly using `random.shuffle(options)` to prevent the correct answer from always being in the same position.\n* **Answer Key:** The correct answer is provided after each question (you can easily remove this if not needed for your application).",
+                "",
+                "\nThis improved version addresses the issues in the previous responses and provides a more robust and extensible framework for generating multiple-choice questions.  You can continue to expand it by adding more topics, difficulty levels, and question types within the `generate_question` function."
+            ],
+            "descriptive_5": [
+                "What is the difference between a process and a thread? Provide examples. [5 Marks]",
+                "Explain the concept of context switching in operating systems. Provide an example. [5 Marks]",
+                "Describe the role of a scheduler in an operating system. Explain the difference between preemptive and non-preemptive scheduling. [5 Marks]",
+                "What are the advantages of multithreading in operating systems? Provide examples of real-world applications. [5 Marks]"
+            ],
+            "descriptive_6": [
+                "Explain the concept of process synchronization. Discuss how semaphores are used to solve the critical section problem. [6 Marks]",
+                "Describe the role of inter-process communication (IPC) mechanisms in operating systems. Provide examples of IPC methods. [6 Marks]",
+                "Explain the concept of deadlock in operating systems. Discuss the necessary conditions for deadlock and provide examples. [6 Marks]",
+                "Describe the working of the Round Robin scheduling algorithm. Provide an example and analyze its advantages and disadvantages. [6 Marks]"
+            ],
+            "descriptive_7": [
+                "Compare and contrast different CPU scheduling algorithms (e.g., FCFS, SJF, Round Robin). Provide examples and discuss their advantages and disadvantages. [7 Marks]",
+                "Analyze the performance of different memory management techniques (e.g., paging, segmentation). Provide examples and discuss their use cases. [7 Marks]",
+                "Discuss the concept of virtual memory in operating systems. Explain how demand paging works and analyze its advantages and disadvantages. [7 Marks]",
+                "Compare and contrast the Banker's Algorithm and Resource Allocation Graphs for deadlock avoidance. Provide examples to illustrate their working. [7 Marks]"
+            ],
+            "descriptive_8": [
+                "Design a solution for the Producer-Consumer problem using monitors. Explain the implementation and analyze its correctness. [8 Marks]",
+                "Write a detailed explanation of deadlock prevention techniques. Include examples and discuss their advantages and disadvantages. [8 Marks]",
+                "Explain the working of the Linux process scheduler (Completely Fair Scheduler). Discuss its advantages and how it differs from traditional schedulers. [8 Marks]",
+                "Design a solution for the Dining Philosophers problem using semaphores. Explain the implementation and analyze its correctness. [8 Marks]"
+            ]
+        }
+    }
+}
