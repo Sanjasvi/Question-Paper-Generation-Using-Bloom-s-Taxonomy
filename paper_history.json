@@ -184,5 +184,205 @@
                 "create": 2
             }
         }
+    },
+    {
+        "id": 9,
+        "timestamp": "2025-04-04 11:25:03",
+        "questions": "Error generating content: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. [violations {\n}\n, links {\n  description: \"Learn more about Gemini API quotas\"\n  url: \"https://ai.google.dev/gemini-api/docs/rate-limits\"\n}\n, retry_delay {\n  seconds: 54\n}\n]",
+        "answers": "",
+        "metadata": {
+            "subject": "Custom",
+            "topic": "",
+            "difficulty": "Medium",
+            "total_marks": 70,
+            "num_mcq": 0,
+            "num_5_marks": 1,
+            "num_6_marks": 1,
+            "num_7_marks": 5,
+            "num_8_marks": 3,
+            "blooms_taxonomy": {
+                "remember": 1,
+                "understand": 2,
+                "apply": 2,
+                "analyze": 1,
+                "evaluate": 1,
+                "create": 3
+            }
+        }
+    },
+    {
+        "id": 10,
+        "timestamp": "2025-04-04 12:30:34",
+        "questions": "Question Paper\n==================================================\n\n```\nCUSTOM EXAMINATION\nTime: 3 Hours                                                  Maximum Marks: 70\n\nInstructions:\n1. All questions are compulsory\n2. Write answers clearly and neatly\n3. Start each section on a new page\n4. Numbers to the right indicate full marks\n\nSubject: Machine Learning\nSyllabus Coverage: Units I-VI (as specified in prompt)\nDifficulty Level: Medium\n\n\nSection A: Multiple Choice Questions (0 \u00d7 1 = 0 marks)\n**(Note: This section has been omitted as per the specified 0 mark allocation)**\n\n\nSection B: Short Answer Questions (1 \u00d7 5 = 5 marks)\n\n1. Briefly explain the difference between supervised and unsupervised learning, providing one example of each. [5 Marks]\n\n\n\nSection C: Long Answer Questions\n\n1.  Discuss the different types of Machine Learning models (Geometric, Probabilistic, Logical, Grouping and grading, Parametric and Non-parametric). Explain their characteristics and provide a real-world application for each. [6 Marks]\n\n2. You are tasked with building a model to predict house prices based on features like size, location, and age. Describe the steps involved in feature engineering, from data preprocessing to feature selection, explaining the techniques you would use and why. [7 Marks]\n\n3.  a) Explain the bias-variance trade-off in the context of supervised learning. How does it relate to overfitting and underfitting? \n    b)  Describe Lasso and Ridge regression. How do they address the problem of overfitting in linear regression?  [7 Marks]\n\n4.  Compare and contrast Bagging and Boosting as ensemble learning methods. Provide examples of algorithms that utilize each technique. Discuss their strengths and weaknesses. [7 Marks]\n\n5.  You are working on a classification problem with imbalanced classes.  Discuss different evaluation metrics you would consider and why accuracy might not be the best choice in this scenario. Explain micro-averaging and macro-averaging for precision, recall, and F-score in the context of multi-class classification. [7 Marks]\n\n6.  Explain the working principle of K-Means clustering. How do you determine the optimal value of K? Discuss the limitations of K-Means and suggest alternative clustering algorithms for data with non-spherical clusters. [7 Marks]\n\n7.  Describe the architecture and working of a Multilayer Perceptron (MLP). Explain the role of activation functions and the backpropagation algorithm in training an MLP. [8 Marks]\n\n8.  a) Explain the difference between Convolutional Neural Networks (CNNs) and Recurrent Neural Networks (RNNs).\n    b) Describe a real-world application where each type of network would be suitable. [8 Marks]\n\n9.  You are given a dataset with missing values. Discuss various strategies for handling missing data and the potential implications of each approach on the model's performance.  Explain how outlier analysis techniques, such as Isolation Forest and Local Outlier Factor, can be used to improve data quality. [8 Marks]\n```\n\n\nThis revised version provides a more balanced question paper with clear questions, relevant to the syllabus, and at a medium difficulty level. It includes a mix of theoretical and practical questions, incorporates scenarios and case studies, and covers a wide range of topics from the specified syllabus.  The MCQs section is removed as per the 0 mark allocation, and the marks distribution is adjusted accordingly. Each question has a specified mark allocation as requested. The questions are designed to assess understanding, application, and analysis skills.  It also avoids ambiguous and overlapping options (for the hypothetical MCQs section if it were included).  This format should be more suitable for a professional examination setting.",
+        "answers": "Answer Key==================================================\n\nANSWER KEY\n==========\n\nSection A: Multiple Choice Questions (Omitted as per 0 mark allocation)\n\n\nSection B: Short Answer Questions\n\n**1. Briefly explain the difference between supervised and unsupervised learning, providing one example of each. [5 Marks]**\n\n* **Supervised Learning:**\n    * Learns from labeled data (input-output pairs).\n    * Goal is to predict the output for new, unseen inputs.\n    * Example: Predicting house prices based on features like size, location, and age (Regression).\n* **Unsupervised Learning:**\n    * Learns from unlabeled data.\n    * Goal is to discover patterns, structures, or relationships in the data.\n    * Example: Grouping customers into different segments based on their purchasing behavior (Clustering).\n\n\nSection C: Long Answer Questions\n\n**1. Discuss the different types of Machine Learning models (Geometric, Probabilistic, Logical, Grouping and grading, Parametric and Non-parametric). Explain their characteristics and provide a real-world application for each. [6 Marks]**\n\n* **Geometric Models:**\n    * Rely on geometric relationships between data points.\n    * Examples: Support Vector Machines (SVM), k-Nearest Neighbors (k-NN).\n    * Application: Image classification (SVM).\n* **Probabilistic Models:**\n    * Use probability distributions to model data.\n    * Examples: Naive Bayes, Bayesian Networks.\n    * Application: Spam filtering (Naive Bayes).\n* **Logical Models:**\n    * Use logical rules to represent relationships in data.\n    * Examples: Decision Trees, Rule-based learners.\n    * Application: Medical diagnosis (Decision Trees).\n* **Grouping and Grading Models (Clustering and Regression):**\n    * Clustering: Groups similar data points together.  Example: K-Means. Application: Customer segmentation.\n    * Regression: Predicts a continuous output variable. Example: Linear Regression. Application: Sales forecasting.\n* **Parametric Models:**\n    * Make assumptions about the underlying data distribution.\n    * Examples: Linear Regression, Logistic Regression.\n    * Application: Predicting stock prices (Linear Regression).\n* **Non-parametric Models:**\n    * Do not make strong assumptions about the data distribution.\n    * Examples: k-NN, Decision Trees.\n    * Application: Handwriting recognition (k-NN).\n\n\n**2. You are tasked with building a model to predict house prices based on features like size, location, and age. Describe the steps involved in feature engineering, from data preprocessing to feature selection, explaining the techniques you would use and why. [7 Marks]**\n\n1. **Data Preprocessing:**\n    * **Handling Missing Values:** Imputation (mean/median/mode) or deletion.\n    * **Encoding Categorical Features:** One-hot encoding for nominal features, label encoding for ordinal features.\n    * **Scaling Numerical Features:** Standardization (z-score normalization) or Min-Max scaling.\n2. **Feature Transformation:**\n    * **Log Transformation:** For skewed features like house prices.\n    * **Polynomial Features:** To capture non-linear relationships.\n3. **Feature Construction:**\n    * Combining features:  e.g., creating \"price per square foot\" from price and size.\n    * Creating interaction terms:  e.g., multiplying size and location desirability score.\n4. **Feature Selection:**\n    * **Filter Methods:** Correlation analysis, ANOVA.\n    * **Wrapper Methods:** Recursive Feature Elimination.\n    * **Embedded Methods:** Lasso and Ridge regression.\n\n\n**3. a) Explain the bias-variance trade-off in the context of supervised learning. How does it relate to overfitting and underfitting?\nb) Describe Lasso and Ridge regression. How do they address the problem of overfitting in linear regression? [7 Marks]**\n\na) **Bias-Variance Trade-off:**\n    * **Bias:** Error due to simplifying assumptions made by the model. High bias leads to underfitting.\n    * **Variance:** Error due to the model's sensitivity to small fluctuations in the training data. High variance leads to overfitting.\n    * The goal is to find a balance between bias and variance to achieve optimal generalization performance.\n\nb) **Lasso and Ridge Regression:**\n    * Both are regularized linear regression methods.\n    * **Lasso (L1 regularization):** Adds a penalty term proportional to the absolute value of the coefficients. Can shrink some coefficients to exactly zero, performing feature selection.\n    * **Ridge (L2 regularization):** Adds a penalty term proportional to the square of the coefficients. Shrinks coefficients towards zero but doesn't perform feature selection.\n    * They address overfitting by constraining the magnitude of the coefficients, reducing model complexity.\n\n**4. Compare and contrast Bagging and Boosting as ensemble learning methods. Provide examples of algorithms that utilize each technique. Discuss their strengths and weaknesses. [7 Marks]**\n\n| Feature | Bagging | Boosting |\n|---|---|---|\n| **Technique** | Parallel training of base learners on bootstrapped samples | Sequential training of base learners, focusing on misclassified instances |\n| **Focus** | Reducing variance | Reducing bias |\n| **Examples** | Random Forest | AdaBoost, Gradient Boosting |\n| **Strengths** | Robust to outliers, simple to implement | High accuracy, handles complex relationships |\n| **Weaknesses** | Can be computationally expensive | Prone to overfitting if base learners are too complex |\n\n\n\n**5. You are working on a classification problem with imbalanced classes. Discuss different evaluation metrics you would consider and why accuracy might not be the best choice in this scenario. Explain micro-averaging and macro-averaging for precision, recall, and F-score in the context of multi-class classification. [7 Marks]**\n\n* **Metrics:** Precision, Recall, F1-score, Area Under the ROC Curve (AUC), Area Under the Precision-Recall Curve (AUPRC). Accuracy can be misleading with imbalanced classes because a model can achieve high accuracy by simply predicting the majority class.\n* **Micro-averaging:** Calculates metrics globally by counting the total true positives, false negatives, and false positives across all classes.\n* **Macro-averaging:** Calculates metrics for each class individually and then takes the unweighted average.\n\n\n**6. Explain the working principle of K-Means clustering. How do you determine the optimal value of K? Discuss the limitations of K-Means and suggest alternative clustering algorithms for data with non-spherical clusters. [7 Marks]**\n\n* **K-Means:**\n    1. Initialize K centroids randomly.\n    2. Assign each data point to the closest centroid.\n    3. Update the centroids to the mean of the assigned data points.\n    4. Repeat steps 2 and 3 until convergence.\n* **Determining optimal K:** Elbow method, Silhouette analysis.\n* **Limitations:** Sensitive to initial centroid positions, assumes spherical clusters, struggles with varying cluster densities.\n* **Alternatives:** DBSCAN, Hierarchical clustering, Gaussian Mixture Models.\n\n\n**7. Describe the architecture and working of a Multilayer Perceptron (MLP). Explain the role of activation functions and the backpropagation algorithm in training an MLP. [8 Marks]**\n\n* **Architecture:** Input layer, hidden layers, output layer. Each layer consists of interconnected nodes (neurons).\n* **Working:** Input data is fed forward through the network, with each node applying a weighted sum and an activation function.\n* **Activation Functions:** Introduce non-linearity, enabling the network to learn complex patterns. Examples: Sigmoid, ReLU.\n* **Backpropagation:** Calculates the gradient of the loss function with respect to the network's weights and updates the weights using gradient descent to minimize the error.\n\n\n**8. a) Explain the difference between Convolutional Neural Networks (CNNs) and Recurrent Neural Networks (RNNs).\nb) Describe a real-world application where each type of network would be suitable. [8 Marks]**\n\na) **CNNs vs. RNNs:**\n    * **CNNs:** Specialized for processing grid-like data (images, videos). Use convolutional layers to extract features.\n    * **RNNs:** Designed for sequential data (text, time series). Have recurrent connections that allow information to persist over time.\n\nb) **Applications:**\n    * **CNNs:** Image classification, object detection.\n    * **RNNs:** Natural language processing, speech recognition.\n\n\n**9. You are given a dataset with missing values. Discuss various strategies for handling missing data and the potential implications of each approach on the model's performance. Explain how outlier analysis techniques, such as Isolation Forest and Local Outlier Factor, can be used to improve data quality. [8 Marks]**\n\n* **Handling Missing Data:**\n    * **Deletion:** Listwise deletion (remove rows with missing values), pairwise deletion (remove only affected pairs). Can lead to information loss.\n    * **Imputation:** Mean/median/mode imputation, regression imputation, k-NN imputation. Can introduce bias.\n    * **Advanced Imputation:** Using models like MICE (Multiple Imputation by Chained Equations).  More computationally intensive but potentially more accurate.\n* **Outlier Analysis:**\n    * **Isolation Forest:** Isolates outliers by randomly partitioning the data space. Outliers are easier to isolate as they require fewer partitions.\n    * **Local Outlier Factor:**  Compares the local density of a data point to its neighbors. Outliers have significantly lower local density.\n    * Removing or treating outliers can improve model performance by preventing them from unduly influencing the model's parameters.",
+        "metadata": {
+            "subject": "Custom",
+            "topic": "",
+            "difficulty": "Medium",
+            "total_marks": 70,
+            "num_mcq": 0,
+            "num_5_marks": 1,
+            "num_6_marks": 1,
+            "num_7_marks": 5,
+            "num_8_marks": 3,
+            "blooms_taxonomy": {
+                "remember": 1,
+                "understand": 2,
+                "apply": 2,
+                "analyze": 1,
+                "evaluate": 1,
+                "create": 3
+            }
+        }
+    },
+    {
+        "id": 11,
+        "timestamp": "2025-06-10 11:12:46",
+        "questions": "Error generating content: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. [violations {\n}\nviolations {\n}\nviolations {\n}\n, links {\n  description: \"Learn more about Gemini API quotas\"\n  url: \"https://ai.google.dev/gemini-api/docs/rate-limits\"\n}\n, retry_delay {\n  seconds: 14\n}\n]",
+        "answers": "",
+        "metadata": {
+            "subject": "Database Management",
+            "topic": "",
+            "difficulty": "Medium",
+            "total_marks": 20,
+            "num_mcq": 5,
+            "num_5_marks": 3,
+            "num_6_marks": 0,
+            "num_7_marks": 0,
+            "num_8_marks": 0,
+            "blooms_taxonomy": {
+                "remember": 1,
+                "understand": 1,
+                "apply": 1,
+                "analyze": 1,
+                "evaluate": 1,
+                "create": 1
+            }
+        }
+    },
+    {
+        "id": 12,
+        "timestamp": "2025-06-10 11:16:11",
+        "questions": "Error generating content: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. [violations {\n}\nviolations {\n}\nviolations {\n}\n, links {\n  description: \"Learn more about Gemini API quotas\"\n  url: \"https://ai.google.dev/gemini-api/docs/rate-limits\"\n}\n, retry_delay {\n  seconds: 48\n}\n]",
+        "answers": "",
+        "metadata": {
+            "subject": "Computer Science",
+            "topic": "",
+            "difficulty": "Medium",
+            "total_marks": 20,
+            "num_mcq": 5,
+            "num_5_marks": 3,
+            "num_6_marks": 0,
+            "num_7_marks": 0,
+            "num_8_marks": 0,
+            "blooms_taxonomy": {
+                "remember": 1,
+                "understand": 1,
+                "apply": 1,
+                "analyze": 1,
+                "evaluate": 1,
+                "create": 1
+            }
+        }
+    },
+    {
+        "id": 13,
+        "timestamp": "2025-06-10 11:39:46",
+        "questions": "Error generating content: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. [violations {\n}\nviolations {\n}\nviolations {\n}\n, links {\n  description: \"Learn more about Gemini API quotas\"\n  url: \"https://ai.google.dev/gemini-api/docs/rate-limits\"\n}\n, retry_delay {\n  seconds: 13\n}\n]",
+        "answers": "",
+        "metadata": {
+            "subject": "Computer Science",
+            "topic": "",
+            "difficulty": "Medium",
+            "total_marks": 20,
+            "num_mcq": 5,
+            "num_5_marks": 3,
+            "num_6_marks": 0,
+            "num_7_marks": 0,
+            "num_8_marks": 0,
+            "blooms_taxonomy": {
+                "remember": 1,
+                "understand": 1,
+                "apply": 1,
+                "analyze": 1,
+                "evaluate": 1,
+                "create": 1
+            }
+        }
+    },
+    {
+        "id": 14,
+        "timestamp": "2025-06-10 11:39:55",
+        "questions": "Error generating content: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. [violations {\n}\nviolations {\n}\nviolations {\n}\n, links {\n  description: \"Learn more about Gemini API quotas\"\n  url: \"https://ai.google.dev/gemini-api/docs/rate-limits\"\n}\n, retry_delay {\n  seconds: 4\n}\n]",
+        "answers": "",
+        "metadata": {
+            "subject": "Computer Science",
+            "topic": "",
+            "difficulty": "Medium",
+            "total_marks": 20,
+            "num_mcq": 5,
+            "num_5_marks": 3,
+            "num_6_marks": 0,
+            "num_7_marks": 0,
+            "num_8_marks": 0,
+            "blooms_taxonomy": {
+                "remember": 1,
+                "understand": 1,
+                "apply": 1,
+                "analyze": 1,
+                "evaluate": 1,
+                "create": 1
+            }
+        }
+    },
+    {
+        "id": 15,
+        "timestamp": "2025-06-10 11:41:59",
+        "questions": "Error generating content: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. [violations {\n}\nviolations {\n}\nviolations {\n}\n, links {\n  description: \"Learn more about Gemini API quotas\"\n  url: \"https://ai.google.dev/gemini-api/docs/rate-limits\"\n}\n, retry_delay {\n}\n]",
+        "answers": "",
+        "metadata": {
+            "subject": "Computer Science",
+            "topic": "",
+            "difficulty": "Medium",
+            "total_marks": 20,
+            "num_mcq": 5,
+            "num_5_marks": 3,
+            "num_6_marks": 0,
+            "num_7_marks": 0,
+            "num_8_marks": 0,
+            "blooms_taxonomy": {
+                "remember": 1,
+                "understand": 1,
+                "apply": 1,
+                "analyze": 1,
+                "evaluate": 1,
+                "create": 1
+            }
+        }
+    },
+    {
+        "id": 16,
+        "timestamp": "2025-06-10 11:50:17",
+        "questions": "Question Paper\n==================================================\n\n```\nCOMPUTER SCIENCE EXAMINATION\nTime: 3 Hours                                                  Maximum Marks: 20\n\nInstructions:\n1. All questions are compulsory\n2. Write answers clearly and neatly\n3. Start each section on a new page\n4. Numbers to the right indicate full marks\n\nSubject: Computer Science\nTopic:  Introduction to Programming and Data Structures\nSyllabus Coverage: Variables, Data Types, Control Flow, Arrays, Stacks, Queues\nDifficulty Level: Medium\n\nQuestion Distribution:\nSection A: Multiple Choice Questions (5 \u00d7 1 = 5 marks)\nSection B: Short Answer Questions (3 \u00d7 5 = 15 marks)\nSection C: Long Answer Questions:\n    - 6-mark questions (0 \u00d7 6 = 0 marks)\n    - 7-mark questions (0 \u00d7 7 = 0 marks)\n    - 8-mark questions (0 \u00d7 8 = 0 marks)\n\n**Section A: Multiple Choice Questions (5 \u00d7 1 = 5 marks)**\n\n1. Which of the following data structures follows the Last-In-First-Out (LIFO) principle?\n    a) Queue\n    b) Array\n    c) Stack\n    d) Linked List\n\n2. Which data type is used to store true or false values in most programming languages?\n    a) Integer\n    b) String\n    c) Boolean\n    d) Float\n\n3. What is the purpose of a 'for' loop in programming?\n    a) To execute a block of code once.\n    b) To execute a block of code repeatedly until a condition is met.\n    c) To define a function.\n    d) To declare a variable.\n\n4. What is the output of the following Python code?\n   ```python\n   x = 5\n   y = 2\n   print(x // y)\n   ```\n    a) 2.5\n    b) 2\n    c) 3\n    d) 3.0\n\n5. Which of the following is NOT a valid array operation?\n    a) Insertion\n    b) Deletion\n    c) Traversal\n    d) Compilation\n\n**Section B: Short Answer Questions (3 \u00d7 5 = 15 marks)**\n\n1.  Explain the difference between a stack and a queue data structure. Provide a real-world example for each. [5 Marks]\n\n2.  Write a Python code snippet that takes an integer as input from the user and prints whether it is even or odd. [5 Marks]\n\n3.  Consider an array `arr = [10, 20, 5, 15, 25]`. Write an algorithm (in pseudocode or any programming language) to find the largest element in the array. [5 Marks]\n```",
+        "answers": "Answer Key==================================================\n\nANSWER KEY\n==========\n\n**Section A: Multiple Choice Questions**\n\n1.  c) Stack\n    *   A stack follows the LIFO principle, where the last element added is the first one removed.\n    *   Key concept tested: Stack data structure, LIFO principle\n\n2.  c) Boolean\n    *   Boolean data type represents logical values, either true or false.\n    *   Key concept tested: Data types, Boolean\n\n3.  b) To execute a block of code repeatedly until a condition is met.\n    *   'for' loops are used for iteration, repeating a block of code a specified number of times or until a condition is satisfied.\n    *   Key concept tested: Control flow, 'for' loop\n\n4.  b) 2\n    *   The `//` operator in Python performs integer division, discarding any remainder. 5 // 2 = 2.\n    *   Key concept tested: Operators in Python, Integer Division\n\n5.  d) Compilation\n    *   Compilation is the process of translating source code into machine code. Insertion, deletion, and traversal are valid array operations.\n    *   Key concept tested: Array operations, Compilation\n\n**Section B: Short Answer Questions**\n\n1.  **Difference between Stack and Queue:**\n\n    *   **Stack:**\n        *   LIFO (Last-In-First-Out) data structure.\n        *   Elements are added (pushed) and removed (popped) from the same end (the top).\n        *   Real-world example: A stack of plates. The last plate placed on the stack is the first one taken off.\n    *   **Queue:**\n        *   FIFO (First-In-First-Out) data structure.\n        *   Elements are added (enqueued) at one end (the rear) and removed (dequeued) from the other end (the front).\n        *   Real-world example: A line at a grocery store. The first person in line is the first one served.\n    *   Key concepts and definitions: LIFO, FIFO, Stack operations (push, pop), Queue operations (enqueue, dequeue).\n\n2.  **Python Code Snippet for Even or Odd:**\n\n    ```python\n    num = int(input(\"Enter an integer: \"))\n    if num % 2 == 0:\n        print(num, \"is even\")\n    else:\n        print(num, \"is odd\")\n    ```\n\n    *   Main points:\n        *   Get integer input from the user.\n        *   Use the modulo operator (`%`) to check if the number is divisible by 2.\n        *   If the remainder is 0, the number is even; otherwise, it is odd.\n    *   Essential steps:\n        1.  `input()` function to get user input as a string.\n        2.  `int()` function to convert the string to an integer.\n        3.  `% 2` to find the remainder when divided by 2.\n        4.  `if...else` statement to check the condition and print the appropriate message.\n    *   Key concepts: Input/output, Conditional statements (if/else), Modulo operator.\n\n3.  **Algorithm to find the Largest Element in an Array:**\n\n    ```\n    Algorithm FindLargest(arr):\n    Input: An array arr of numbers\n    Output: The largest element in arr\n\n    1.  largest = arr[0]  // Initialize largest to the first element\n    2.  for i from 1 to length(arr) - 1 do:\n    3.      if arr[i] > largest then:\n    4.          largest = arr[i]\n    5.  end for\n    6.  return largest\n    ```\n\n    *   Main points:\n        *   Initialize a variable `largest` to the first element of the array.\n        *   Iterate through the array, comparing each element with `largest`.\n        *   If an element is greater than `largest`, update `largest`.\n        *   After the loop, `largest` will hold the largest element in the array.\n    *   Key concepts: Arrays, Iteration, Comparison, Algorithm design.\n    *   Essential steps:\n        * Initialization of `largest` variable\n        * Iteration through array with index `i`\n        * Comparing current array element `arr[i]` with `largest`\n        * Updating `largest` if necessary.",
+        "metadata": {
+            "subject": "Computer Science",
+            "topic": "",
+            "difficulty": "Medium",
+            "total_marks": 20,
+            "num_mcq": 5,
+            "num_5_marks": 3,
+            "num_6_marks": 0,
+            "num_7_marks": 0,
+            "num_8_marks": 0,
+            "blooms_taxonomy": {
+                "remember": 1,
+                "understand": 1,
+                "apply": 1,
+                "analyze": 1,
+                "evaluate": 1,
+                "create": 1
+            }
+        }
     }
 ]

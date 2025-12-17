@@ -40,7 +40,7 @@ class QuestionPaperGenerator:
         try:
             api_key = open("api_key.txt","r").read()
             genai.configure(api_key=api_key)
-            return genai.GenerativeModel("gemini-1.5-pro")
+            return genai.GenerativeModel("gemini-2.0-flash")
         except Exception as e:
             st.error(f"Error loading model: {str(e)}")
             return None

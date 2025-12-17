@@ -16,7 +16,7 @@ from datetime import timedelta
 
 # Set wide layout and custom theme
 st.set_page_config(
-    page_title="Advanced Question Paper Generator",
+    page_title="Question Paper Generator Using Bloom's Taxonomy",
     layout="wide",
     initial_sidebar_state="expanded",
     menu_items={
